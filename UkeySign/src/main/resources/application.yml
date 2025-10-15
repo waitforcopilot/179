@@ -1,0 +1,24 @@
+websocket:
+  url: ws://127.0.0.1:61232
+  #url: wss://wss.singlewindow.cn:61231
+
+spring:
+  activemq:
+    broker-url: tcp://152.136.198.111:61616
+    user: admin
+    password: admin
+    in-memory: false
+    pool:
+      enabled: true
+      max-connections: 10
+      idle-timeout: 30000
+      expiry-timeout: 0
+  data:
+    mongodb:
+      host: 152.136.198.111
+      port: 27017
+      database: server_auto
+      username: server_auto
+      password: Wnu3kkdf12kifdf79
+server:
+  port: 5060

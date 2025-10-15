@@ -1,0 +1,10 @@
+version: '2.2'
+services:
+  haiguan_query:
+    build:
+      context: ./
+      dockerfile: ./Dockerfile
+    image: registry.cn-beijing.aliyuncs.com/boya_datacenter/datacenter_haiguan_query:huichenzhongxing
+    container_name: datacenter_haiguan_query
+    ports:
+      - 8090:8090

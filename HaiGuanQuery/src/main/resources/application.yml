@@ -1,0 +1,21 @@
+server:
+  port: 8090
+
+spring:
+  activemq:
+    broker-url: tcp://127.0.0.1:61616
+    user: admin
+    password: admin
+    in-memory: false
+    pool:
+      enabled: true
+      max-connections: 10
+      idle-timeout: 30000
+      expiry-timeout: 0
+  data:
+    mongodb:
+      host: 127.0.0.1
+      port: 27017
+      database: server_auto
+      username: server_auto
+      password: Wnu3kkdf12kifdf79
